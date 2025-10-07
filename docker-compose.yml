@@ -1,0 +1,9 @@
+services:
+  mysql:
+    image: mariadb
+    environment:
+      MYSQL_ROOT_PASSWORD: test
+      MYSQL_DATABASE: testdb
+    ports:
+      - "3306:3306"
+    command: --binlog-format=ROW --log-bin=mysql-bin --server-id=1
